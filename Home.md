@@ -33,3 +33,7 @@ $socket->setAuthorizedDomains(["localhost", "example.com"]) // The origin domain
 | Socket Time out (the waiting time for datas) in microseconds | int  | 10000   | setSocketTimeOut(int $msec) |
 | Domain use for socket connection (virtualHost) | string| localhost   | setDomainForSocket(string $domain) |
 | The log and max memory limit <br> If the log Limit is exceeded, the program log the memory usage,<br> if the max limit is exceeded, the program pause | int| memory_limit   | setMemoryLimits(int $logLimit, int $maxLimit) |
+
+### Add a model class (as example)
+
+The Models Interface perform method who must be implemented to get the instance of the WebSocket.
