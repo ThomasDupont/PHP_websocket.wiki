@@ -2,7 +2,7 @@
 
 ## interface ModelInterface
 
-### public void addInstance(php_websocket\WebSocket $webSocket);
+### public void addInstance(_php_websocket\WebSocket_ $webSocket);
 
 $webSocket, instance of WebSocket class <br>
 MUST be implemented <br>
